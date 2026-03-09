@@ -18,4 +18,13 @@ describe('Bank', () => {
   })
 
   // TODO: withdraw tests to increase coverage
+  describe('withdraw', () => {
+    test('deposit and withdraw', () => {
+      bank.deposit(100)
+      expect(bank.getBalance()).toBe(100)
+
+      bank.withdraw(50)
+      expect(bank.getBalance()).toBe(50)
+    })
+  })
 })
